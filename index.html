@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mercerie FZ</title>
+    <meta name="description"
+        content="Mercerie FZ — Luxury fabrics, threads, and craft supplies in Algiers. Premium quality for designers and creators.">
+    <meta name="theme-color" content="#0a0a0a">
+
+    <!-- SVG Favicon (inline gold logo) -->
+    <link rel="icon" type="image/png" href="assets/logo.png">
+
+    <!-- Progressive Web App Manifest -->
+    <link rel="manifest"
+        href="data:application/json;base64,eyJuYW1lIjoiTWVyY2VyaWUgRloiLCJzaG9ydF9uYW1lIjoiTWVyY2VyaWUgRloiLCJzdGFydF91cmwiOiIvIiwiZGlzcGxheSI6InN0YW5kYWxvbmUiLCJiYWNrZ3JvdW5kX2NvbG9yIjoiIzBhMGEwYSIsInRoZW1lX2NvbG9yIjoiI0ZGRDcwMCJ9">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/social-icons.css">
+    <link rel="stylesheet" href="css/icons.css">
+
+    <!-- Favicon for legacy browsers -->
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+    <link rel="apple-touch-icon" href="assets/favicon.png">
+</head>
+
+
+<body>
+    <!-- HEADER -->
+    <header class="site-header" id="header">
+        <div class="logo-container">
+            <a href="#" class="logo">
+                <img src="assets/logo.png" alt="Mercerie FZ">
+            </a>
+            <div class="brand-text">
+                <h1>Mercerie FZ</h1>
+                <p>Premium Haberdashery & Craft Supplies</p>
+            </div>
+        </div>
+
+        <nav id="nav">
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#locations">Locations</a>
+            <a href="#contact">Contact</a>
+
+            <div class="lang-toggle">
+                <button id="langEn">EN</button>
+                <button id="langFr">FR</button>
+                <button id="langAr">AR</button>
+            </div>
+        </nav>
+
+        <div class="menu-toggle" id="menuToggle">
+            <span></span><span></span><span></span>
+        </div>
+    </header>
+
+
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2 class="hero-title" data-translate="hero-title">Your Fashion, Our Passion</h2>
+            <p class="hero-subtitle" data-translate="hero-subtitle">Premium fabrics, threads, and accessories for
+                creators and designers in Algiers</p>
+            <div class="hero-cta">
+                <a href="#products" class="btn btn-primary" data-translate="btn-explore">Explore Products</a>
+                <a href="#contact" class="btn btn-secondary" data-translate="btn-contact">Contact Us</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="reveal">
+        <div class="container">
+            <h2 class="section-title" data-translate="about-title">About Mercerie FZ</h2>
+            <p class="section-subtitle" data-translate="about-subtitle">Crafting excellence since the beginning</p>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-translate="about-text-1">Mercerie FZ is a premium haberdashery and craft supplies store
+                        offering high-quality fabrics, threads, and accessories for designers, tailors, and creative
+                        enthusiasts.</p>
+                    <p data-translate="about-text-2">We pride ourselves on sourcing the finest materials from around the
+                        world, ensuring every creator has access to premium supplies that bring their visions to life.
+                    </p>
+                </div>
+
+                <div class="features-grid">
+                    <div class="feature-card reveal">
+                        <h3 data-translate="feature-quality">✨ Premium Quality</h3>
+                        <p data-translate="feature-quality-text">Durable, beautiful materials from premium cottons to
+                            specialty trims</p>
+                    </div>
+                    <div class="feature-card reveal">
+                        <h3 data-translate="feature-advice">💡 Expert Advice</h3>
+                        <p data-translate="feature-advice-text">Friendly staff ready to help choose the perfect
+                            materials</p>
+                    </div>
+                    <div class="feature-card reveal">
+                        <h3 data-translate="feature-variety">🎨 Wide Selection</h3>
+                        <p data-translate="feature-variety-text">Extensive range of fabrics, threads, and accessories
+                        </p>
+                    </div>
+                    <div class="feature-card reveal">
+                        <h3 data-translate="feature-service">🚀 Fast Service</h3>
+                        <p data-translate="feature-service-text">Quick turnaround and convenient pickup options</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section id="products" class="reveal">
+        <div class="container">
+            <h2 class="section-title" data-translate="products-title">Our Premium Collection</h2>
+            <p class="section-subtitle" data-translate="products-subtitle">Handpicked materials for discerning creators
+            </p>
+
+            <div class="products-grid">
+                <div class="product-card reveal" data-product="fabric">
+                    <span class="product-badge" data-translate="badge-new">New</span>
+                    <div class="product-image">
+                        <svg class="product-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2c-4 0-8 .5-8 4v9c0 3.5 4 4 8 4s8-.5 8-4V6c0-3.5-4-4-8-4zm0 2c3.6 0 6 .5 6 2s-2.4 2-6 2-6-.5-6-2 2.4-2 6-2zM6 8.2c1.8 1.2 4 1.3 6 1.3s4.2-.1 6-1.3v2.3c0 1.5-2.4 2-6 2s-6-.5-6-2V8.2zm0 4.3c1.8 1.2 4 1.3 6 1.3s4.2-.1 6-1.3v2.3c0 1.5-2.4 2-6 2s-6-.5-6-2v-2.3z" />
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3 data-translate="product-fabric">Premium Cotton Fabric</h3>
+                        <p data-translate="product-fabric-desc">Soft, luxurious cotton — 150cm wide. Perfect for elegant
+                            garments.</p>
+                        <div class="product-price">1,200 DZD</div>
+                        <button class="btn btn-primary" data-translate="btn-view">View Details</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-product="thread">
+                    <div class="product-image">
+                        <svg class="product-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M11 4c0-1.1.9-2 2-2s2 .9 2 2v9h3V4c0-2.76-2.24-5-5-5S8 1.24 8 4v9h3V4zm-7 9c0-1.1.9-2 2-2s2 .9 2 2v9h3v-9c0-2.76-2.24-5-5-5s-5 2.24-5 5v9h3v-9zm21 2c0-1.1-.9-2-2-2s-2 .9-2 2v9h-3v-9c0-2.76 2.24-5 5-5s5 2.24 5 5v9h-3v-9z" />
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3 data-translate="product-thread">Polyester Thread Pack</h3>
+                        <p data-translate="product-thread-desc">Strong multipurpose thread pack in 24 vibrant colors.
+                        </p>
+                        <div class="product-price">200 DZD</div>
+                        <button class="btn btn-primary" data-translate="btn-view">View Details</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-product="ribbon">
+                    <span class="product-badge" data-translate="badge-popular">Popular</span>
+                    <div class="product-image">
+                        <svg class="product-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 3L8 9h8l-4-6zM3 13l4-6 4 6H3zm14 0l-4-6 4 6h-4zm3 2v6H4v-6h16z" />
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3 data-translate="product-ribbon">Satin Ribbon (10m)</h3>
+                        <p data-translate="product-ribbon-desc">Luxurious satin ribbon for elegant trims and
+                            decorations.</p>
+                        <div class="product-price">450 DZD</div>
+                        <button class="btn btn-primary" data-translate="btn-view">View Details</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-product="buttons">
+                    <div class="product-image">
+                        <svg class="product-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 4c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3z" />
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3 data-translate="product-buttons">Designer Button Set</h3>
+                        <p data-translate="product-buttons-desc">Premium buttons in various styles — gold, silver, and
+                            pearl finishes.</p>
+                        <div class="product-price">350 DZD</div>
+                        <button class="btn btn-primary" data-translate="btn-view">View Details</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-product="lace">
+                    <div class="product-image">
+                        <svg class="product-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l-5.5 9.5L12 22l5.5-10.5L12 2zm0 3.84L15.16 12 12 20.16 8.84 12 12 5.84z" />
+                            <path d="M17.5 12L12 22l-5.5-10L12 2l5.5 10zm-11 0l5.5 10 5.5-10L12 2 6.5 12z"
+                                opacity="0.3" />
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3 data-translate="product-lace">French Lace</h3>
+                        <p data-translate="product-lace-desc">Delicate French lace — ideal for bridal and evening wear.
+                        </p>
+                        <div class="product-price">800 DZD</div>
+                        <button class="btn btn-primary" data-translate="btn-view">View Details</button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal" data-product="scissors">
+                    <div class="product-image">
+                        <svg class="product-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M8 4a4 4 0 1 0-4 4c.6 0 1.1-.1 1.6-.3L9 12l-3.4 4.3c-.5-.2-1-.3-1.6-.3a4 4 0 1 0 4 4c0-.6-.1-1.1-.3-1.6L12 15l6.3 3.7c-.2.5-.3 1-.3 1.6a4 4 0 1 0 4-4c-.6 0-1.1.1-1.6.3L17 12l3.4-4.3c.5.2 1 .3 1.6.3a4 4 0 1 0-4-4c0 .6.1 1.1.3 1.6L15 9 8.7 5.3c.2-.5.3-1 .3-1.6zM4 6a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm0 16a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm16-16a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm0 16a2 2 0 1 1 0-4 2 2 0 0 1 0 4z" />
+                        </svg>
+                    </div>
+                    <div class="product-info">
+                        <h3 data-translate="product-scissors">Professional Scissors</h3>
+                        <p data-translate="product-scissors-desc">Sharp, durable fabric scissors with ergonomic design.
+                        </p>
+                        <div class="product-price">950 DZD</div>
+                        <button class="btn btn-primary" data-translate="btn-view">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCATIONS SECTION -->
+    <section id="locations" class="reveal">
+        <div class="container">
+            <h2 class="section-title" data-translate="locations-title">Our Locations</h2>
+            <p class="section-subtitle" data-translate="locations-subtitle">Visit us in Algiers</p>
+
+            <div class="locations-grid">
+
+                <!-- 🟡 Bachdjarah -->
+                <div class="location-card reveal">
+                    <h3 data-translate="location-bachd">Bachdjarah</h3>
+                    <div class="location-info">
+                        <div>
+                            <svg class="info-icon" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                            </svg>
+                            <span data-translate="location-bachd-address">32 Rue Mohamed Belouizdad, Bachdjarah,
+                                Alger</span>
+                        </div>
+                        <div>
+                            <svg class="info-icon" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z" />
+                            </svg>
+                            <span data-translate="hours">09:00 - 19:00</span>
+                        </div>
+                        <div>
+                            <span>📞</span>
+                            <span>
+                                <a href="https://wa.me/213673111946" target="_blank">+213 673 11 19 46</a> /
+                                <a href="https://wa.me/213559348800" target="_blank">+213 559 34 88 00</a>
+                            </span>
+                        </div>
+                    </div>
+
+                    <span class="status-badge" data-status="bachd" data-translate="status-open">
+                        Open Now
+                    </span>
+
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/merceriefz/" target="_blank" aria-label="Instagram"
+                            class="social-link">
+                            <img src="assets/instagram.svg" alt="Instagram" class="social-icon">
+                        </a>
+
+                        <a href="https://www.facebook.com/profile.php?id=100068311497117" target="_blank"
+                            aria-label="Facebook" class="social-link">
+                            <img src="assets/facebook.svg" alt="Facebook" class="social-icon">
+                        </a>
+
+                        <a href="https://www.tiktok.com/@mercerie.fz" target="_blank" aria-label="TikTok"
+                            class="social-link">
+                            <img src="assets/tiktok.svg" alt="TikTok" class="social-icon">
+                        </a>
+                    </div>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3197.996037526868!2d3.1164602!3d36.7226564!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128e53985b8e23bb%3A0xe37d0d51709b5e16!2s32%20Rue%20Mohamed%20Belouizdad%2C%20Bachdjarah%2C%20Alger!5e0!3m2!1sen!2sdz!4v1761304835320!5m2!1sen!2sdz"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="map-frame">
+                    </iframe>
+                </div>
+
+                <!-- 🟡 Didouche Mourad -->
+                <div class="location-card reveal">
+                    <h3 data-translate="location-didouche">Didouche Mourad</h3>
+                    <div class="location-info">
+                        <div>
+                            <span>📍</span>
+                            <span data-translate="location-didouche-address">45 Rue Didouche Mourad, Belcourt,
+                                Alger</span>
+                        </div>
+                        <div>
+                            <span>🕐</span>
+                            <span data-translate="hours-didouche">09:00 - 20:00</span>
+                        </div>
+                        <div>
+                            <span>📞</span>
+                            <span>
+                                <a href="https://wa.me/213673111946" target="_blank">+213 673 11 19 46</a> /
+                                <a href="https://wa.me/213559348800" target="_blank">+213 559 34 88 00</a>
+                            </span>
+                        </div>
+                    </div>
+
+                    <span class="status-badge" data-status="didouche" data-translate="status-open">
+                        Open Now
+                    </span>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/mercerie_fz_belcourt/" target="_blank" aria-label="Instagram"
+                            class="social-link">
+                            <img src="assets/instagram.svg" alt="Instagram" class="social-icon">
+                        </a>
+
+                        <a href="https://www.facebook.com/profile.php?id=61570835996455" target="_blank"
+                            aria-label="Facebook" class="social-link">
+                            <img src="assets/facebook.svg" alt="Facebook" class="social-icon">
+                        </a>
+
+                        <a href="https://www.tiktok.com/@mercerie.fz.bilco" target="_blank" aria-label="TikTok"
+                            class="social-link">
+                            <img src="assets/tiktok.svg" alt="TikTok" class="social-icon">
+                        </a>
+                    </div>
+
+
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3192.996037526868!2d3.0489063943467736!3d36.76414503413451!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128e52f8e8e8e8e8%3A0x123456789abcdef!2s45%20Rue%20Didouche%20Mourad%2C%20Belcourt%2C%20Alger!5e0!3m2!1sen!2sdz!4v1761305682676!5m2!1sen!2sdz"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="map-frame">
+                    </iframe>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="reveal">
+        <div class="contact-container">
+            <h2 class="section-title" data-translate="contact-title">Get In Touch</h2>
+            <p class="section-subtitle" data-translate="contact-subtitle">We'd love to hear from you</p>
+
+            <div class="contact-form">
+                <div class="form-success" id="formSuccess">✓ Message sent successfully! We'll get back to you soon.
+                </div>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name" data-translate="form-name">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" data-translate="form-email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message" data-translate="form-message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" id="submitBtn" data-translate="btn-send">Send
+                        Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4 data-translate="footer-about">About Us</h4>
+                <p data-translate="footer-about-text">Premium haberdashery supplies for designers and creators in
+                    Algiers.</p>
+            </div>
+
+            <div class="footer-section">
+                <h4 data-translate="footer-contact">Contact</h4>
+                <p>
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56-.35-.12-.74-.03-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z" />
+                    </svg>
+                    <a href="https://wa.me/213673111946" target="_blank">+213 673 11 19 46</a>
+                    <a href="https://wa.me/213559348800" target="_blank">+213 559 34 88 00</a>
+                </p>
+                <p>
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                    </svg>
+                    fz.mercerie@gmail.com
+                </p>
+                <p>
+                    <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
+                    </svg>
+                    Bachdjarah & Didouche Mourad
+                </p>
+            </div>
+
+            <div class="footer-section">
+                <h4 data-translate="footer-hours">Hours</h4>
+                <p data-translate="footer-hours-weekday">Sat-Thu : 9:00 - 18:00</p>
+                <p data-translate="footer-hours-sunday">Friday: Closed</p>
+            </div>
+
+            <div class="footer-section">
+                <h4 data-translate="footer-follow">Follow Us</h4>
+                <div class="social-links">
+
+                    <a href="https://www.instagram.com/mercerie_fz_belcourt/" target="_blank" aria-label="Instagram"
+                        class="social-link">
+                        <img src="assets/instagram.svg" alt="Instagram" class="social-icon">
+                    </a>
+
+                    <a href="https://www.facebook.com/profile.php?id=61570835996455" target="_blank"
+                        aria-label="Facebook" class="social-link">
+                        <img src="assets/facebook.svg" alt="Facebook" class="social-icon">
+                    </a>
+
+                    <a href="https://www.tiktok.com/@mercerie.fz.bilco" target="_blank" aria-label="TikTok"
+                        class="social-link">
+                        <img src="assets/tiktok.svg" alt="TikTok" class="social-icon">
+                    </a>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; <span id="year"></span> Mercerie FZ. <span data-translate="footer-rights">All rights
+                    reserved.</span> | <span data-translate="footer-crafted">Crafted with care for creators</span></p>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/213673111946" class="whatsapp-float" target="_blank" rel="noopener"
+        aria-label="Contact us on WhatsApp">
+        <svg class="social-icon whatsapp-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="14" fill="url(#whatsapp-gradient)" />
+            <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M16 30C23.732 30 30 23.732 30 16C30 8.26801 23.732 2 16 2C8.26801 2 2 8.26801 2 16C2 18.5109 2.661 20.8674 3.81847 22.905L2 30L9.31486 28.3038C11.3014 29.3854 13.5789 30 16 30ZM16 27.8462C22.5425 27.8462 27.8462 22.5425 27.8462 16C27.8462 9.45754 22.5425 4.15385 16 4.15385C9.45754 4.15385 4.15385 9.45754 4.15385 16C4.15385 18.5261 4.9445 20.8675 6.29184 22.7885L5.23077 26.7692L9.33073 25.7739C11.2043 27.0291 13.5011 27.8462 16 27.8462Z"
+                fill="#00E676" />
+            <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M12.4752 9.59495C12.214 8.97165 11.9273 8.95017 11.6647 8.93113C11.4488 8.91502 11.2066 8.91589 10.9644 8.91589C10.7222 8.91589 10.3223 9.00455 9.98486 9.37007C9.64743 9.73559 8.76923 10.5616 8.76923 12.2438C8.76923 13.926 10.0374 15.5519 10.2069 15.7941C10.3764 16.0363 12.5962 19.6159 16.0805 21.0225C18.9754 22.1878 19.576 21.9978 20.2168 21.9455C20.8577 21.8932 22.2645 21.1196 22.5519 20.2891C22.8394 19.4587 22.8394 18.7374 22.7546 18.5957C22.6699 18.454 22.4277 18.3705 22.0641 18.2035C21.7005 18.0364 20.0231 17.2104 19.6856 17.0957C19.3482 16.981 19.106 16.9236 18.8638 17.2891C18.6216 17.6547 17.9653 18.4228 17.7493 18.665C17.5334 18.9072 17.3175 18.9359 16.9539 18.7688C16.5903 18.6018 15.4668 18.2171 14.1331 17.0171C13.0937 16.0847 12.3847 14.9303 12.1688 14.5647C11.9529 14.1992 12.1445 13.9991 12.3287 13.8149C12.4947 13.6489 12.6977 13.3797 12.8848 13.1637C13.072 12.9478 13.1293 12.7956 13.244 12.5534C13.3587 12.3112 13.3014 12.0952 13.2167 11.9282C13.132 11.7611 12.4403 10.0598 12.4752 9.59495Z"
+                fill="white" />
+            <defs>
+                <linearGradient id="whatsapp-gradient" x1="16" y1="2" x2="16" y2="30" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#25D366" />
+                    <stop offset="1" stop-color="#128C7E" />
+                </linearGradient>
+            </defs>
+        </svg>
+    </a>
+
+    <!-- MODAL -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>

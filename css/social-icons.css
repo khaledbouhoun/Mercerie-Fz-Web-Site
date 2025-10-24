@@ -1,0 +1,65 @@
+/* Social Media Icons Styles */
+.social-links {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.social-links a {
+    text-decoration: none;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+.social-links a:hover {
+    transform: translateY(-2px);
+}
+
+.social-icon {
+    width: 32px;
+    height: 32px;
+    transition: all 0.3s;
+}
+
+.social-links a:hover .social-icon {
+    transform: scale(1.1);
+}
+
+/* Specific icon styles */
+.facebook-icon circle {
+    fill: url(#facebook-gradient);
+}
+
+.instagram-icon rect {
+    fill: url(#instagram-gradient-1);
+}
+
+.tiktok-icon path:first-child {
+    fill: #EE1D52;
+}
+
+.tiktok-icon path:nth-child(2) {
+    fill: #000000;
+}
+
+.tiktok-icon path:nth-child(3) {
+    fill: #69C9D0;
+}
+
+.whatsapp-icon path:first-child {
+    fill: #BFC8D0;
+}
+
+.whatsapp-icon path:nth-child(2) {
+    fill: url(#whatsapp-gradient);
+}
+
+/* Floating WhatsApp button */
+.whatsapp-float .whatsapp-icon {
+    width: 48px;
+    height: 48px;
+}

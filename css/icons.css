@@ -1,0 +1,39 @@
+/* Main Icons Styles */
+.icon {
+    width: 24px;
+    height: 24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+}
+
+/* Header Logo */
+.logo-icon {
+    width: 32px;
+    height: 32px;
+    color: #000;
+}
+
+/* Product Icons */
+.product-icon {
+    width: 48px;
+    height: 48px;
+    color: var(--gold-light);
+}
+
+/* Info Icons */
+.info-icon {
+    width: 20px;
+    height: 20px;
+    color: var(--gold-light);
+    margin-right: 0.5rem;
+}
+
+/* Contact Icons */
+.contact-icon {
+    width: 18px;
+    height: 18px;
+    color: var(--text-muted);
+    margin-right: 0.5rem;
+}
